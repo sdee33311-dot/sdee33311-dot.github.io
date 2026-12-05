@@ -70,3 +70,62 @@ For full documentation visit [mkdocs.org](https://www.mkdocs.org).
   </main>
 </body>
 </html>
+# 2. GitHub와 Web Blog 시작하기
+
+HTML과 CSS로 구성된 정적 웹페이지를 실제로 인터넷에 공개하려면 웹 서버(호스팅)가 필요합니다. 이번 장에서는 전 세계 개발자들이 가장 많이 사용하는 플랫폼인 **GitHub**를 알아보고, 가입부터 저장소(Repository) 생성, **GitHub Pages**를 통한 웹페이지 배포까지 한 번에 진행해 봅니다.
+
+---
+
+## 1. GitHub.com이란?
+
+**GitHub.com**은 분산 버전 관리 시스템인 **Git**을 기반으로 소스 코드를 저장하고 협업할 수 있게 해주는 클라우드 플랫폼입니다.
+
+* **코드 저장 및 버전 관리:** 작업한 HTML, CSS, Markdown 파일의 변경 이력을 안전하게 기록하고 언제든 이전 상태로 되돌릴 수 있습니다.
+* **협업과 오픈소스 생태계:** 다른 사람의 코드를 참고하거나 함께 수정하며 프로젝트를 발전시킬 수 있습니다.
+* **무료 정적 웹 호스팅 (GitHub Pages):** 저장소에 올린 웹 파일을 별도의 서버 구축 비용 없이 웹사이트나 기술 블로그로 바로 서비스할 수 있습니다.
+
+> **왜 GitHub로 웹 블로그를 만들까요?**
+> 광고나 플랫폼 제약 없이 나만의 디자인과 구조로 블로그를 운영할 수 있고, 글 작성(Markdown)부터 버전 관리, 배포까지 개발자 친화적인 워크플로우로 관리할 수 있기 때문입니다.
+
+---
+
+## 2. GitHub 가입, Repository 생성, Web Page Deploy
+
+실제로 내 웹페이지를 인터넷에 띄우는 과정은 크게 **3단계**로 이루어집니다.
+
+### ① GitHub 가입하기
+
+1. 브라우저에서 [github.com](https://github.com)에 접속한 뒤 **Sign up**을 클릭합니다.
+2. 이메일 주소, 비밀번호, **Username(사용자 이름)**을 입력하고 인증 절차를 완료합니다.
+3. **Username 주의사항:** 나중에 기본 블로그 주소가 `https://<Username>.github.io` 형태로 만들어지므로, 깔끔하고 기억하기 쉬운 영문 아이디를 정하는 것이 좋습니다.
+
+### ② Repository(저장소) 생성하기
+
+**Repository(레포지토리)**는 프로젝트 파일들이 담기는 온라인 폴더입니다.
+
+1. 로그인 후 우측 상단의 **`+`** 아이콘을 누르고 **New repository**를 선택합니다.
+2. **Repository name**을 입력합니다.
+   * **개인 대표 블로그 주소(`https://<Username>.github.io`)로 쓸 경우:** 반드시 `<Username>.github.io`와 똑같은 이름으로 만듭니다. (예: 아이디가 `honggildong`이면 `honggildong.github.io`)
+   * **일반 프로젝트 페이지(`https://<Username>.github.io/<저장소명>/`)로 쓸 경우:** 원하는 프로젝트 이름을 입력합니다. (예: `my-web-blog`)
+3. 공개 범위는 무료 GitHub Pages 사용을 위해 **Public**으로 선택합니다.
+4. **Add a README file**에 체크한 뒤 **Create repository**를 클릭합니다.
+
+### ③ Web Page Deploy(배포)하기
+
+저장소에 첫 웹페이지를 올리고 GitHub Pages 기능을 활성화합니다.
+
+1. 생성된 저장소 화면에서 **Add file > Create new file**을 클릭합니다.
+2. 파일 이름을 `index.html`로 입력하고 아래 내용을 작성합니다.
+
+```html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>나의 첫 GitHub 웹 블로그</title>
+</head>
+<body>
+  <h1>안녕하세요! GitHub Pages 블로그입니다.</h1>
+  <p>첫 번째 웹페이지 배포에 성공했습니다.</p>
+</body>
