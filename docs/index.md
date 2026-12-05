@@ -69,7 +69,9 @@ For full documentation visit [mkdocs.org](https://www.mkdocs.org).
     <a href="[https://docs.github.com/pages](https://docs.github.com/pages)">GitHub Pages 문서 보기</a>
   </main>
 </body>
-</html>
+</html>```  
+
+
 # 2. GitHub와 Web Blog 시작하기
 
 HTML과 CSS로 구성된 정적 웹페이지를 실제로 인터넷에 공개하려면 웹 서버(호스팅)가 필요합니다. 이번 장에서는 전 세계 개발자들이 가장 많이 사용하는 플랫폼인 **GitHub**를 알아보고, 가입부터 저장소(Repository) 생성, **GitHub Pages**를 통한 웹페이지 배포까지 한 번에 진행해 봅니다.
@@ -128,4 +130,5 @@ HTML과 CSS로 구성된 정적 웹페이지를 실제로 인터넷에 공개하
 <body>
   <h1>안녕하세요! GitHub Pages 블로그입니다.</h1>
   <p>첫 번째 웹페이지 배포에 성공했습니다.</p>
-</body>
+</body>```
+
